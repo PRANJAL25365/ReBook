@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Browse Books | ReBook</title>
+
+    <link rel="stylesheet" href="css/browse.css">
+</head>
+
+<body>
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <h2>ReBook</h2>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse.html">Browse Books</a></li>
+                <li><a href="sell-book.html">Sell Book</a></li>
+                <li id="loginLink"><a href="login.html">Login</a></li>
+            </ul>
+            <div id="profileSection" style="display: none;" class="profile-section">
+
+                <button class="profile-btn" id="profileBtn">
+        👤 <span id="userName"></span> ▼
+    </button>
+
+                <div class="profile-dropdown" id="profileDropdown">
+
+                    <a href="profile.html">👤 My Profile</a>
+
+                    <a href="my-books.html">📚 My Books</a>
+
+                    <a href="purchase-history.html">🛒 Purchase History</a>
+
+                    <a href="#" id="logoutBtn">🚪 Logout</a>
+
+                </div>
+
+            </div>
+
+        </nav>
+        <section class="browse-header">
+
+            <h1>Browse Books</h1>
+
+            <p>Find affordable second-hand books from students.</p>
+
+            <div class="top-controls">
+
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search by Book Name, Author or Category">
+                    <button>Search</button>
+                </div>
+
+                <div class="filter-container">
+
+                    <label>Filter by Category:</label>
+
+                    <select id="categoryFilter">
+            <option value="All">All Categories</option>
+            <option value="School Books">School Books</option>
+            <option value="College Books">College Books</option>
+            <option value="Competitive Exams">Competitive Exams</option>
+            <option value="Story Books">Story Books</option>
+        </select>
+
+                </div>
+                <div class="sort-container">
+
+                    <label>Sort By:</label>
+
+                    <select id="priceSort">
+        <option value="default">Default</option>
+        <option value="lowToHigh">Price : Low to High</option>
+        <option value="highToLow">Price : High to Low</option>
+    </select>
+
+                </div>
+
+            </div>
+            <section class="books">
+                <div id="userBooks"></div>
+            </section>
+        </section>
+
+    </header>
+    <script src="JS/browse.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purchase History | ReBook</title>
+
+    <link rel="stylesheet" href="CSS/purchase-history.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <h2>ReBook</h2>
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse.html">Browse Books</a></li>
+                <li><a href="sell-book.html">Sell Book</a></li>
+
+                <li id="loginLink">
+                    <a href="login.html">Login</a>
+                </li>
+
+            </ul>
+
+            <div id="profileSection" class="profile-section" style="display:none;">
+
+                <button class="profile-btn" id="profileBtn">
+
+                👤 <span id="userName"></span> ▼
+
+            </button>
+
+                <div class="profile-dropdown" id="profileDropdown">
+
+                    <a href="profile.html">👤 My Profile</a>
+
+                    <a href="my-books.html">📚 My Books</a>
+
+                    <a href="purchase-history.html">🛒 Purchase History</a>
+
+                    <a href="#" id="logoutBtn">🚪 Logout</a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <section class="purchase-container">
+
+        <h1>Purchase History</h1>
+
+        <div id="purchaseList" class="purchase-list">
+
+        </div>
+
+    </section>
+
+    <script src="JS/purchase-history.js"></script>
+
+</body>
+
+</html>

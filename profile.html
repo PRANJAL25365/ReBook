@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | ReBook</title>
+
+    <link rel="stylesheet" href="CSS/profile.css">
+</head>
+
+<body>
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <h2>ReBook</h2>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse.html">Browse Books</a></li>
+                <li><a href="sell-book.html">Sell Book</a></li>
+                <li id="loginLink">
+                    <a href="login.html">Login</a>
+                </li>
+            </ul>
+
+            <div id="profileSection" style="display:none;" class="profile-section">
+
+                <button class="profile-btn" id="profileBtn">
+
+                👤 <span id="userName"></span> ▼
+
+            </button>
+
+                <div class="profile-dropdown" id="profileDropdown">
+
+                    <a href="profile.html">👤 My Profile</a>
+
+                    <a href="my-books.html">📚 My Books</a>
+
+                    <a href="purchase-history.html">🛒 Purchase History</a>
+
+                    <a href="#" id="logoutBtn">🚪 Logout</a>
+
+                </div>
+
+            </div>
+
+        </nav>
+        <section class="profile-container">
+
+            <div class="profile-card">
+
+                <h1>My Profile</h1>
+
+                <div class="profile-info">
+
+                    <p>
+                        <strong>Name :</strong>
+                        <span id="profileName"></span>
+                    </p>
+
+                    <p>
+                        <strong>Email :</strong>
+                        <span id="profileEmail"></span>
+                    </p>
+
+                </div>
+
+            </div>
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <h2 id="listedBooks">0</h2>
+                    <p>Books Listed</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2 id="soldBooks">0</h2>
+                    <p>Books Sold</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2 id="purchasedBooks">0</h2>
+                    <p>Books Purchased</p>
+                </div>
+
+            </div>
+        </section>
+
+    </header>
+
+
+
+    <script src="JS/profile.js"></script>
+
+</body>
+
+</html>

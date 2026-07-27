@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Details | ReBook</title>
+    <link rel="stylesheet" href="CSS/book-details.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>ReBook</h2>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="browse.html">Browse Books</a></li>
+            <li><a href="sell-book.html">Sell Book</a></li>
+            <li id="loginLink"><a href="login.html">Login</a></li>
+        </ul>
+
+        <div id="profileSection" style="display: none;" class="profile-section">
+
+            <button class="profile-btn" id="profileBtn">
+            👤 <span id="userName"></span> ▼
+        </button>
+
+            <div class="profile-dropdown" id="profileDropdown">
+
+                <a href="profile.html">👤 My Profile</a>
+
+                <a href="my-books.html">📚 My Books</a>
+
+                <a href="purchase-history.html">🛒 Purchase History</a>
+
+                <a href="#" id="logoutBtn">🚪 Logout</a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Book Details -->
+
+    <section class="book-details">
+
+        <div class="book-image">
+            <img id="bookImage" src="" alt="Book Image">
+        </div>
+
+        <div class="book-info">
+
+            <h1 id="bookTitle">NCERT Mathematics Class 10</h1>
+
+            <p class="author">
+                Author :
+                <span id="bookAuthor"></span>
+            </p>
+
+            <h2 id="bookPrice">₹180</h2>
+
+            <p>
+                <strong>Category:</strong>
+                <span id="bookCategory"></span>
+            </p>
+
+            <p>
+                <strong>Course:</strong>
+                <span id="bookCourse"></span>
+            </p>
+
+            <p>
+                <strong>Subject:</strong>
+                <span id="bookSubject"></span>
+            </p>
+
+            <p>
+                <strong>Condition:</strong>
+                <span id="bookCondition"></span>
+            </p>
+
+            <p class="description" id="bookDescription"></p>
+
+            <div class="seller">
+
+                <h3>Seller Details</h3>
+
+                <p><strong>Name:</strong> Aman Verma</p>
+
+                <p>
+                    <strong>Location:</strong>
+                    <span id="bookCity"></span>
+                </p>
+
+                <p><strong>Contact:</strong> <span id="sellerContact"></span></p>
+
+            </div>
+
+            <button class="contact-btn">
+                Contact Seller
+            </button>
+
+        </div>
+
+    </section>
+    <script src="JS/book-details.js"></script>
+</body>
+
+</html>

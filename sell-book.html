@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell Book | ReBook</title>
+    <link rel="stylesheet" href="CSS/sell-book.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>ReBook</h2>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="browse.html">Browse Books</a></li>
+            <li><a href="sell-book.html">Sell Book</a></li>
+            <li id="loginLink"><a href="login.html">Login</a></li>
+        </ul>
+
+        <div id="profileSection" style="display: none;" class="profile-section">
+
+            <button class="profile-btn" id="profileBtn">
+            👤 <span id="userName"></span> ▼
+        </button>
+
+            <div class="profile-dropdown" id="profileDropdown">
+
+                <a href="profile.html">👤 My Profile</a>
+
+                <a href="my-books.html">📚 My Books</a>
+
+                <a href="purchase-history.html">🛒 Purchase History</a>
+
+                <a href="#" id="logoutBtn">🚪 Logout</a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Sell Book Form -->
+
+    <section class="sell-container">
+
+        <h1>Sell Your Book</h1>
+
+        <form id="sellBookForm">
+
+            <label>Upload Book Image</label>
+            <input type="file" id="bookImage" accept="image/*">
+
+            <label>Book Title</label>
+            <input type="text" id="bookTitle" placeholder="Enter Book Title">
+            <small id="titleError" class="error"></small>
+            <label>Author / Publisher</label>
+            <input type="text" id="author" placeholder="Enter Author Name">
+
+            <label>Category</label>
+
+            <select id="category">
+    <option>School Books</option>
+    <option>College Books</option>
+    <option>Competitive Exams</option>
+    <option>Story Books</option>
+</select>
+            <<label>Class / Course</label>
+
+                <select id="course">
+    <option>Select Class / Course</option>
+    <option>Class 6</option>
+    <option>Class 7</option>
+    <option>Class 8</option>
+    <option>Class 9</option>
+    <option>Class 10</option>
+    <option>Class 11</option>
+    <option>Class 12</option>
+    <option>B.Tech</option>
+    <option>BCA</option>
+    <option>B.Com</option>
+    <option>BA</option>
+    <option>Other</option>
+</select>
+
+                <label>Subject</label>
+                <input type="text" id="subject" placeholder="Example: Mathematics">
+
+                <label>Book Condition</label>
+
+                <select id="condition">
+    <option>Like New</option>
+    <option>Good</option>
+    <option>Fair</option>
+</select>
+
+                <label>Price</label>
+                <input type="number" id="price" placeholder="Enter Price">
+                <small id="priceError" class="error"></small>
+                <label>Description</label>
+                <textarea id="description" rows="5" placeholder="Write a short description"></textarea>
+
+                <label>City</label>
+                <input type="text" id="city" placeholder="Enter Your City">
+
+                <label>Contact Number</label>
+                <input type="tel" id="contact" placeholder="Enter Mobile Number">
+                <small id="contactError" class="error"></small>
+                <p id="successMessage" class="success"></p>
+                <button type="submit">List My Book</button>
+
+        </form>
+
+    </section>
+    <script src="JS/sell-book.js"></script>
+</body>
+
+</html>

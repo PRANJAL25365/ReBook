@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReBook - Buy & Sell Used Books</title>
+    <link rel="icon" type="image/png" href="images/rebooklogo.png">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- ===================== HEADER ===================== -->
+    <header>
+
+        <nav class="navbar">
+
+            <!-- Logo -->
+            <div class="logo">
+
+                <img src="images/rebooklogo2.png" alt="ReBook Logo">
+
+                <h2>ReBook</h2>
+
+            </div>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse.html">Browse Books</a></li>
+                <li><a href="sell-book.html">Sell Book</a></li>
+            </ul>
+
+            <!-- Buttons -->
+            <!-- Buttons -->
+            <div class="nav-buttons" id="navButtons">
+
+                <a href="login.html">
+                    <button class="login-btn">Login</button>
+                </a>
+
+                <a href="signup.html">
+                    <button class="signup-btn">Sign Up</button>
+                </a>
+
+            </div>
+
+            <div id="profileSection" style="display:none;" class="profile-section">
+
+                <button class="profile-btn" id="profileBtn">
+        👤 <span id="userName"></span> ▼
+    </button>
+
+                <div class="profile-dropdown" id="profileDropdown">
+
+                    <a href="profile.html">👤 My Profile</a>
+
+                    <a href="my-books.html">📚 My Books</a>
+
+                    <a href="purchase-history.html">🛒 Purchase History</a>
+
+                    <a href="#" id="logoutBtn">🚪 Logout</a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Buy & Sell Used Books at Affordable Prices</h1>
+
+            <p>
+                ReBook helps students buy affordable second-hand books and sell their old books easily.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="browse.html">
+                    <button class="explore-btn">Explore Books</button>
+                </a>
+
+                <a href="sell-book.html">
+                    <button class="sell-btn">Sell Your Book</button>
+                </a>
+
+            </div>
+            <div class="search-box">
+                <input type="text" id="homeSearch" placeholder="Search books, authors or subjects...">
+                <button id="homeSearchBtn">Search</button>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/greenbook.png" alt="Books">
+        </div>
+
+    </section>
+    <!-- ================= Popular Categories ================= -->
+
+    <section class="categories">
+
+        <h2>Popular Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <h3>📘 School Books</h3>
+                <p>1200+ Books</p>
+            </div>
+
+            <div class="category-card">
+                <h3>💻 College Books</h3>
+                <p>850+ Books</p>
+            </div>
+
+            <div class="category-card">
+                <h3>📚 Competitive Exams</h3>
+                <p>950+ Books</p>
+            </div>
+
+            <div class="category-card">
+                <h3>📖 Novels</h3>
+                <p>600+ Books</p>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= Featured Books ================= -->
+
+    <section class="featured-books">
+
+        <h2>Featured Books</h2>
+
+        <div class="books-container" id="featuredBooks">
+
+        </div>
+
+    </section>
+    <!-- ================= WHY CHOOSE REBOOK ================= -->
+
+    <section class="why-us">
+
+        <h2>Why Choose ReBook?</h2>
+
+        <div class="why-container">
+
+            <div class="why-card">
+                <h3>💰 Save Money</h3>
+                <p>Buy quality second-hand books at affordable prices.</p>
+            </div>
+
+            <div class="why-card">
+                <h3>♻️ Reuse Books</h3>
+                <p>Give your old books a second life and reduce waste.</p>
+            </div>
+
+            <div class="why-card">
+                <h3>🤝 Trusted Students</h3>
+                <p>Buy and sell books within the student community.</p>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+                <h2>ReBook</h2>
+                <p>
+                    ReBook is a platform where students can buy and sell second-hand books at affordable prices.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+
+                <a href="#">Home</a>
+                <a href="#">Browse Books</a>
+                <a href="#">Sell Book</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact</h3>
+
+                <p>📧 support@rebook.com</p>
+                <p>📞 +91 7408008058</p>
+                <p>📍 Varanasi, Uttar Pradesh</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="copyright">
+            <p>© 2026 ReBook. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+    <script src="JS/index.js"></script>
+</body>
+
+</html>
